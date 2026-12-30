@@ -1,0 +1,8 @@
+{
+  "description": "羊毛情报站：购物/AI/VIP/生活/银行/游戏/出行七类免费福利一站汇总，S/A/B分级与官方核实标注，游戏直连Epic/Steam官方接口，每天8/12/20点自动抓取更新，支持搜索、筛选、收藏和标记已领取。",
+  "entry": "client/dist/index.html",
+  "name": "羊毛",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "free-deals-hub"
+}

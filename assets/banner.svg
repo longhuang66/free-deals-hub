@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#171310"/>
+  <circle cx="1020" cy="60" r="150" fill="#f5b921" opacity="0.14"/><circle cx="1120" cy="250" r="110" fill="#f5b921" opacity="0.10"/><g transform="rotate(-18 940 150)"><rect x="880" y="105" width="130" height="86" rx="14" fill="none" stroke="#f5b921" stroke-width="5"/><circle cx="905" cy="128" r="9" fill="#f5b921"/></g>
+  <rect x="72" y="66" width="56" height="6" rx="3" fill="#f5b921"/>
+  <text x="72" y="150" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="64" font-weight="700" fill="#ffffff">羊毛情报站</text>
+  <text x="74" y="196" font-family="'Helvetica Neue',Arial,sans-serif" font-size="26" letter-spacing="4" fill="#f5b921">FREE DEALS HUB</text>
+  <text x="74" y="242" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="24" fill="#d8d8d8">七类免费福利一站汇总 · 分级核实 · 每日自动更新</text>
+</svg>
